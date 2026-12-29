@@ -1,0 +1,9 @@
+project: savantenvs/NRI
+target: fuzz_h265_annexb
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_h265_annexb/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_h265_annexb
+    libfuzzer: true
+    timeout: 10

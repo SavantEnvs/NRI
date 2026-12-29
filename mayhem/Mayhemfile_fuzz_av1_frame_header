@@ -1,0 +1,9 @@
+project: savantenvs/NRI
+target: fuzz_av1_frame_header
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_av1_frame_header/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_av1_frame_header
+    libfuzzer: true
+    timeout: 10
